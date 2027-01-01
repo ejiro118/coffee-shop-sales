@@ -1,6 +1,6 @@
 # Coffee Shop Sales: Pipeline and Forecast
 
-[View the live dashboard](https://claude.ai/artifact/5UY4cCPWHRnLqRiQQbBdZN)
+[View the live dashboard](https://ejiro118.github.io/coffee-shop-sales/)
 
 Sample sales data from three coffee stores, January to June 2023.
 
